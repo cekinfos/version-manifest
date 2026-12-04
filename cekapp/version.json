@@ -1,6 +1,6 @@
 {
     "schemaVersion": 1,
-    "updatedAt"    : "2026-11-11T13:30:00Z",
-    "android"      : {"latestBuild": 261111004, "latestVersion": "1.13.12", "releaseNotes": ""},
-    "ios"          : {"latestBuild": 261111004, "latestVersion": "1.13.12", "releaseNotes": ""}
+    "updatedAt"    : "2026-12-04T10:41:00Z",
+    "android"      : {"latestBuild": 261203001, "latestVersion": "1.13.14", "releaseNotes": ""},
+    "ios"          : {"latestBuild": 261203001, "latestVersion": "1.13.14", "releaseNotes": ""}
 }
